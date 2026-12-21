@@ -1,0 +1,4 @@
+name: "Whitby the wombat"
+identifier: "editor-whitby-the-wombat-starter"
+type: 'code_editor_scratch'
+build: true

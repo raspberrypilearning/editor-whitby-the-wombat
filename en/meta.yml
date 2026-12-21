@@ -1,8 +1,8 @@
-title: Project title in sentence case
+title: Whitby the wombat
 hero_image: images/banner.png
-description: A short description of the project
+description: Choose Whitby's outfit and show it off on the catwalk
 listed: false
-landing: false
+landing: true
 pdf: false
 steps:
   - title: What you will make
