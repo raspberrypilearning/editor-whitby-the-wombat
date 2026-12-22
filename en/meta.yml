@@ -1,15 +1,30 @@
 title: Whitby the wombat
 hero_image: images/banner.png
-description: Choose Whitby's outfit and show it off on the catwalk
+description: Dress Whitby the wombat and show the outfit on the catwalk
 listed: false
 landing: true
 pdf: false
 steps:
-  - title: What you will make
-  - title: Step title
+  - title: Put the hat on Whitby
     completion:
-      - engaged      
-  - title: Challenge
+      - engaged
+  - title: Count the clothes
+  - title: Count each piece of clothing once
+  - title: Dress Whitby
+  - title: Change the colour of the clothes
+  - title: Show the Go button
+  - title: Start the show
+  - title: Put the clothes back
+  - title: Hide the Colour button
+  - title: Move Whitby onto the stage
+  - title: Make Whitby pose
+  - title: Add the outfit to the show
+  - title: Change the colour of the outfit
+  - title: Add music
+  - title: Add a cheer
+    completion:
+      - internal
+  - title: Challenges
     challenge: true
     completion:
       - external

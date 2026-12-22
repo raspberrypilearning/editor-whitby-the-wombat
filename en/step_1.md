@@ -1,45 +1,27 @@
-## What you will make
-OR
-## What you will do - change meta if you use this
+## Put the hat on Whitby
 
-A brief description - one or two sentences. 
+Move the hat onto Whitby's head when it is clicked.
 
---- print-only ---
+The starter project is open beside these instructions, with all the sprites and backdrops you need.
 
-![ALT TEXT](images/IMAGE.png)
+## Step 1
 
---- /print-only ---
+Click on the **hat sprite**.
 
---- no-print ---
+![hat sprite](images/hat-sprite.png){:width="100px"}
 
-[Editor embed](https://editor.raspberrypi.org/en/embed/viewer/project-slug)
+## Step 2
 
---- /no-print ---
+Make the hat go onto Whitby and change to its full size.
 
---- no-print ---
+```blocks3
++when this sprite clicked
++go to x: (-63) y: (-7)
++set size to (100) %
+```
 
-Video embed
+## Now run your code
 
-<video width="640" height="360" controls>
-<source src="images/videoname.mp4" type="video/mp4">
-</video>
+Click the **Green Flag** and click on the hat to check that it moves onto Whitby's head.
 
-Youtube embed 
-<html>
-<div style="position: relative; overflow: hidden; padding-top: 56.25%;">
-<iframe style="position: absolute; top: 0; left: 0; right: 0; width: 100%; height: 100%; border: none;" src="https://www.youtube.com/embed/XXXXXXXXX?rel=0&cc_load_policy=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share">
-</iframe>
-</div><br>
-</html>
-
-Scratch embed
-<div class="scratch-preview">
- <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/XXXXXXXXX/?autostart=false" frameborder="0"></iframe>
-</div>
-
---- /no-print ---
-
-### You will need:
-- a
-- b
-- c
+![The hat moving onto Whitby's head.](images/step_1.gif){:width="450px"}

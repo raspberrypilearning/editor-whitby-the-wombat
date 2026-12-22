@@ -1,13 +1,13 @@
 ## What you will make
 
-Choose a cap, top and shoes for Whitby, then show the outfit on the catwalk.
+Dress Whitby the wombat, choose a colour for the clothes, then show the outfit on the catwalk.
 
-Click the **Green Flag**, choose Whitby's clothes, then click **Showtime**.
+Click the **Green Flag**, then click on each piece of clothing. Click **Colour** to change the colour, and click **Go** to start the show.
 
 --- no-print ---
 
 <div class="scratch-preview">
-  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/PROJECT_ID/?autostart=false" frameborder="0" scrolling="no"></iframe>
+  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/1453666566/?autostart=false" frameborder="0" scrolling="no"></iframe>
 </div>
 
 --- /no-print ---
