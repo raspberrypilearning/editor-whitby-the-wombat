@@ -8,14 +8,10 @@ steps:
   - title: Put the hat on Whitby
     completion:
       - engaged
-  - title: Count the clothes
-  - title: Count each piece of clothing once
   - title: Dress Whitby
   - title: Change the colour of the clothes
   - title: Show the Go button
   - title: Start the show
-  - title: Put the clothes back
-  - title: Hide the Colour button
   - title: Move Whitby onto the stage
   - title: Make Whitby pose
   - title: Add the outfit to the show

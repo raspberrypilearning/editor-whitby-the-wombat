@@ -1,22 +1,20 @@
-## Hide the Colour button
+## Change the colour of the outfit
 
-Take the **Colour** button off the stage during the show.
+Make the outfit match the colour of the clothes.
 
-## Step 1
+You're still working on the **outfit sprite**.
 
-Click on the **colour sprite**.
+![outfit sprite](images/outfit-sprite.png){:width="100px"}
 
-![colour sprite](images/colour-sprite.png){:width="100px"}
-
-## Step 2
-
-Hide the button when the `showtime`{:class="block3events"} message is received.
+Change the colour of the outfit each time **Colour** is clicked.
 
 ```blocks3
-+when I receive [showtime v]
-+hide
++when I receive [colour v]
++change [color v] effect by (25)
 ```
 
 ## Now run your code
 
-Click the **Green Flag**, dress Whitby and click **Go** to check that the **Colour** button hides.
+Click the **Green Flag**, dress Whitby, click **Colour**, then click **Go** to check that the outfit is the same colour as the clothes.
+
+![Whitby posing in a coloured outfit.](images/step_9.gif){:width="450px"}

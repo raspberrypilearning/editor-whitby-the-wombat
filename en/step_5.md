@@ -1,28 +1,20 @@
-## Change the colour of the clothes
+## Start the show
 
-Try different colours with the **Colour** button.
+Switch to the castle backdrop when **Go** is clicked.
 
-## Step 1
+You're still working on the **go sprite**.
 
-Click on the **colour sprite**.
+![go sprite](images/go-sprite.png){:width="100px"}
 
-![colour sprite](images/colour-sprite.png){:width="100px"}
-
-## Step 2
-
-Send the `colour`{:class="block3events"} message when the button is clicked.
+Make the **Go** button start the show.
 
 ```blocks3
 +when this sprite clicked
-+broadcast (colour v)
++broadcast (showtime v)
 ```
-
-> [!TIP]
->
-> The clothes already have code that changes their colour when they receive the `colour`{:class="block3events"} message.
 
 ## Now run your code
 
-Click the **Green Flag**, put some clothes on Whitby, then click **Colour** to check that the clothes change colour.
+Click the **Green Flag**, dress Whitby and click **Go** to check that the castle backdrop shows.
 
-![Whitby's clothes changing colour.](images/step_5.gif){:width="450px"}
+![The castle backdrop after Go is clicked.](images/step_5.png){:width="450px"}

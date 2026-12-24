@@ -1,41 +1,28 @@
-## Count each piece of clothing once
+## Change the colour of the clothes
 
-Stop the count going up when the hat is clicked again.
-
-You're still working on the **hat sprite**.
-
-![hat sprite](images/hat-sprite.png){:width="100px"}
+Try different colours with the **Colour** button.
 
 ## Step 1
 
-Put the hat code inside an `if then`{:class="block3control"} block.
+Click on the **colour sprite**.
 
-```blocks3
-when this sprite clicked
-+if < > then
-go to x: (-63) y: (-7)
-set size to (100) %
-change [clothes on v] by (1)
-+end
-```
+![colour sprite](images/colour-sprite.png){:width="100px"}
 
 ## Step 2
 
-Run the blocks only when the hat is not touching Whitby.
+Change the colour of all the clothes when the button is clicked.
 
 ```blocks3
-when this sprite clicked
-if <not <touching (Whitby v)?>> then
-go to x: (-63) y: (-7)
-set size to (100) %
-change [clothes on v] by (1)
-end
++when this sprite clicked
++broadcast (colour v)
 ```
 
 > [!TIP]
 >
-> The hat is only touching Whitby when Whitby is already wearing it.
+> Each piece of clothing already has code that changes its colour when it receives the `colour`{:class="block3events"} message.
 
 ## Now run your code
 
-Click the **Green Flag**, then click on the hat two times to check that `clothes on`{:class="block3variables"} only goes up the first time.
+Click the **Green Flag**, put some clothes on Whitby, then click **Colour** to check that the clothes change colour.
+
+![Whitby's clothes changing colour.](images/step_3.gif){:width="450px"}

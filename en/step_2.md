@@ -1,6 +1,6 @@
-## Count the clothes
+## Dress Whitby
 
-Add one to a counter each time a piece of clothing goes onto Whitby.
+Count each piece of clothing once, then give the same code to the other clothes.
 
 You're still working on the **hat sprite**.
 
@@ -8,23 +8,49 @@ You're still working on the **hat sprite**.
 
 ## Step 1
 
-Add `1`{:class="block3variables"} to `clothes on`{:class="block3variables"} when the hat goes onto Whitby.
+Add a check around the hat code.
 
 ```blocks3
 when this sprite clicked
-go to x: (-63) y: (-7)
++if < > then
+go to (Whitby v)
 set size to (100) %
-+change [clothes on v] by (1)
++end
 ```
 
 ## Step 2
 
-Tick the box next to `clothes on`{:class="block3variables"} in the **Variables** blocks, so that it shows on the stage.
+Only move the hat if Whitby is not already wearing it.
 
-![The ticked box next to clothes on.](images/clothes-on-checkbox.png){:width="250px"}
+```blocks3
+when this sprite clicked
+if <not <touching (Whitby v)?>> then
+go to (Whitby v)
+set size to (100) %
+end
+```
+
+## Step 3
+
+Count the hat as one piece of clothing on Whitby.
+
+```blocks3
+when this sprite clicked
+if <not <touching (Whitby v)?>> then
+go to (Whitby v)
+set size to (100) %
++change [clothes on v] by (1)
+end
+```
+
+## Step 4
+
+Drag the script onto the **top sprite**, the **trousers sprite** and the **shoes sprite** in the **Sprite list**.
+
+![Dragging a script onto another sprite in the Sprite list.](images/copy-script.png){:width="450px"}
 
 ## Now run your code
 
-Click the **Green Flag** and click on the hat two times to check that `clothes on`{:class="block3variables"} goes up each time.
+Click the **Green Flag**, then click on each piece of clothing to check that Whitby gets dressed.
 
-![The clothes on counter going up when the hat is clicked.](images/step_2.gif){:width="450px"}
+![Whitby wearing the hat, top, trousers and shoes.](images/step_2.gif){:width="450px"}

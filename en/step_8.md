@@ -1,29 +1,41 @@
-## Put the clothes back
+## Add the outfit to the show
 
-Show the clothes beside Whitby in their first colour each time the game starts.
+Make the outfit move and pose with Whitby.
 
 ## Step 1
 
-Click on the **hat sprite**.
+Click on the **outfit sprite**.
 
-![hat sprite](images/hat-sprite.png){:width="100px"}
+![outfit sprite](images/outfit-sprite.png){:width="100px"}
 
 ## Step 2
 
-Take away the colour and show the hat when the game starts.
+Show the outfit in its normal costume at the start of the show.
 
 ```blocks3
-when green flag clicked
-go to x: (159) y: (67)
-set size to (60) %
-+clear graphic effects
+when I receive [showtime v]
++switch costume to (normal v)
+go to x: (-300) y: (0)
 +show
+glide (2) secs to x: (0) y: (0)
+wait (1) seconds
+switch costume to (pose1 v)
+wait (1) seconds
+switch costume to (pose2 v)
+wait (1) seconds
+switch costume to (pose1 v)
+wait (1) seconds
+switch costume to (pose2 v)
+wait (1) seconds
+switch costume to (normal v)
 ```
 
-## Step 3
-
-Add the same two blocks to the `when green flag clicked`{:class="block3events"} scripts of the **top sprite**, the **trousers sprite** and the **shoes sprite**.
+> [!TIP]
+>
+> The outfit has costumes with the same names as Whitby's, so the copied blocks work.
 
 ## Now run your code
 
-Click **Colour**, dress Whitby and click **Go**, then click the **Green Flag** to check that the clothes show beside Whitby in their first colour.
+Click the **Green Flag**, dress Whitby and click **Go** to check that Whitby wears the outfit in the show.
+
+![Whitby posing in the outfit.](images/step_8.gif){:width="450px"}

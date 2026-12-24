@@ -1,56 +1,25 @@
-## Show the Go button
+## Move Whitby onto the stage
 
-Make the **Go** button appear when Whitby is wearing all four pieces of clothing.
+Make Whitby glide in from the left when the show starts.
 
 ## Step 1
 
-Click on the **go sprite**.
+Click on the **Whitby sprite**.
 
-![go sprite](images/go-sprite.png){:width="100px"}
+![Whitby sprite](images/Whitby-sprite.png){:width="100px"}
 
 ## Step 2
 
-Start the count at `0`{:class="block3variables"} each time the game starts.
+Start Whitby off the stage, then move to the middle.
 
 ```blocks3
-when green flag clicked
-hide
-go to x: (170) y: (-145)
-+set [clothes on v] to (0)
++when I receive [showtime v]
++go to x: (-300) y: (0)
++glide (2) secs to x: (0) y: (0)
 ```
-
-## Step 3
-
-Make the button wait before it shows.
-
-```blocks3
-when green flag clicked
-hide
-go to x: (170) y: (-145)
-set [clothes on v] to (0)
-+wait until < >
-+show
-```
-
-## Step 4
-
-Wait until `clothes on`{:class="block3variables"} is `4`{:class="block3operators"}.
-
-```blocks3
-when green flag clicked
-hide
-go to x: (170) y: (-145)
-set [clothes on v] to (0)
-wait until <(clothes on) = (4)>
-show
-```
-
-## Step 5
-
-Untick the box next to `clothes on`{:class="block3variables"} to hide it from the stage.
 
 ## Now run your code
 
-Click the **Green Flag** and put all the clothes on Whitby to check that the **Go** button appears.
+Click the **Green Flag**, dress Whitby and click **Go** to check that Whitby glides in from the left.
 
-![The Go button appearing when Whitby is dressed.](images/step_6.gif){:width="450px"}
+![Whitby gliding in from the left.](images/step_6.gif){:width="450px"}

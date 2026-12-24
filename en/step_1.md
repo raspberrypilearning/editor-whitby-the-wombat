@@ -1,6 +1,6 @@
 ## Put the hat on Whitby
 
-Move the hat onto Whitby's head when it is clicked.
+Click on the hat to put it on Whitby's head.
 
 The starter project is open beside these instructions, with all the sprites and backdrops you need.
 
@@ -12,13 +12,17 @@ Click on the **hat sprite**.
 
 ## Step 2
 
-Make the hat go onto Whitby and change to its full size.
+Move the hat onto Whitby at full size.
 
 ```blocks3
 +when this sprite clicked
-+go to x: (-63) y: (-7)
++go to (Whitby v)
 +set size to (100) %
 ```
+
+> [!TIP]
+>
+> The clothes are drawn to fit Whitby, so `go to`{:class="block3motion"} **Whitby** puts the hat in the right place.
 
 ## Now run your code
 

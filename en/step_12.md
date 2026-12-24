@@ -1,45 +1,19 @@
-## Add the outfit to the show
+## Challenges
 
-Make the outfit move and pose with Whitby.
+Make the fashion show your own.
 
-## Step 1
+## Design new clothes
 
-Drag the `when I receive`{:class="block3events"} script onto the **outfit sprite** in the **Sprite list**.
+Paint the clothes and the outfit in your club's colours, or invent a completely different style.
 
-## Step 2
+## Paint the backdrops
 
-Click on the **outfit sprite**.
+Paint your own backdrops for getting dressed and for the show.
 
-![outfit sprite](images/outfit-sprite.png){:width="100px"}
+## Add a photo shoot
 
-## Step 3
+Make the stage flash white each time Whitby switches to a new pose.
 
-Switch to the normal outfit at the start, and show it.
+## Add a third pose
 
-```blocks3
-when I receive [showtime v]
-+switch costume to (normal v)
-go to x: (-300) y: (0)
-+show
-glide (2) secs to x: (0) y: (0)
-wait (1) seconds
-switch costume to (pose1 v)
-wait (1) seconds
-switch costume to (pose2 v)
-wait (1) seconds
-switch costume to (pose1 v)
-wait (1) seconds
-switch costume to (pose2 v)
-wait (1) seconds
-switch costume to (normal v)
-```
-
-> [!TIP]
->
-> The outfit has costumes with the same names as Whitby's, so the copied blocks work.
-
-## Now run your code
-
-Click the **Green Flag**, dress Whitby and click **Go** to check that Whitby wears the outfit in the show.
-
-![Whitby posing in the outfit.](images/step_12.gif){:width="450px"}
+Paint a new pose for Whitby and the outfit, and add it to the show.

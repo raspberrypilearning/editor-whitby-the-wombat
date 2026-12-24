@@ -1,49 +1,30 @@
-## Make Whitby pose
+## Add a cheer
 
-Switch between the two pose costumes in the middle of the stage.
+Play a sound before the last pose.
 
 You're still working on the **Whitby sprite**.
 
-![Whitby sprite](images/whitby-sprite.png){:width="100px"}
+![Whitby sprite](images/Whitby-sprite.png){:width="100px"}
 
 ## Step 1
 
-Switch to the pose1 costume, then the pose2 costume.
+Open the **Sounds** tab.
 
-```blocks3
-when I receive [showtime v]
-go to x: (-300) y: (0)
-glide (2) secs to x: (0) y: (0)
-+wait (1) seconds
-+switch costume to (pose1 v)
-+wait (1) seconds
-+switch costume to (pose2 v)
-```
+![The Sounds tab in Scratch.](images/sounds-tab.png){:width="450px"}
 
 ## Step 2
 
-Do both poses again.
+Click **Choose a Sound** and pick one from the library.
 
-```blocks3
-when I receive [showtime v]
-go to x: (-300) y: (0)
-glide (2) secs to x: (0) y: (0)
-wait (1) seconds
-switch costume to (pose1 v)
-wait (1) seconds
-switch costume to (pose2 v)
-+wait (1) seconds
-+switch costume to (pose1 v)
-+wait (1) seconds
-+switch costume to (pose2 v)
-```
+![The Choose a Sound button in Scratch.](images/sounds-choose.png){:width="250px"}
 
 ## Step 3
 
-Switch back to the normal costume at the end.
+Back in the **Code** tab, add a `start sound`{:class="block3sound"} block before the last pose2 costume and choose your sound.
 
 ```blocks3
 when I receive [showtime v]
+start sound (Dance Snare Beat v)
 go to x: (-300) y: (0)
 glide (2) secs to x: (0) y: (0)
 wait (1) seconds
@@ -53,13 +34,12 @@ switch costume to (pose2 v)
 wait (1) seconds
 switch costume to (pose1 v)
 wait (1) seconds
++start sound (Cheer v)
 switch costume to (pose2 v)
-+wait (1) seconds
-+switch costume to (normal v)
+wait (1) seconds
+switch costume to (normal v)
 ```
 
 ## Now run your code
 
-Click the **Green Flag**, dress Whitby and click **Go** to check that Whitby does both poses two times.
-
-![Whitby switching between the two poses.](images/step_11.gif){:width="450px"}
+Click the **Green Flag**, dress Whitby and click **Go** to check that your sound plays before the last pose.
