@@ -15,7 +15,7 @@ Start the count at `0`{:class="block3variables"} each time the game starts.
 ```blocks3
 when green flag clicked
 hide
-go to x: (170) y: (-120)
+go to x: (170) y: (-145)
 +set [clothes on v] to (0)
 ```
 
@@ -26,7 +26,7 @@ Make the button wait before it shows.
 ```blocks3
 when green flag clicked
 hide
-go to x: (170) y: (-120)
+go to x: (170) y: (-145)
 set [clothes on v] to (0)
 +wait until < >
 +show
@@ -39,7 +39,7 @@ Wait until `clothes on`{:class="block3variables"} is `4`{:class="block3operators
 ```blocks3
 when green flag clicked
 hide
-go to x: (170) y: (-120)
+go to x: (170) y: (-145)
 set [clothes on v] to (0)
 wait until <(clothes on) = (4)>
 show

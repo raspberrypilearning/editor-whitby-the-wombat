@@ -2,7 +2,9 @@
 
 Dress Whitby the wombat, choose a colour for the clothes, then show the outfit on the catwalk.
 
-Click the **Green Flag**, then click on each piece of clothing. Click **Colour** to change the colour, and click **Go** to start the show.
+Click the **Green Flag**, then click on each piece of clothing.
+
+Click **Colour** to change the colour, and click **Go** to start the show.
 
 --- no-print ---
 

@@ -43,4 +43,4 @@ switch costume to (normal v)
 
 ## Now run your code
 
-Click the **Green Flag**, dress Whitby and click **Go** to check that your music plays.
+Click the **Green Flag**, dress Whitby and click **Go** to check that your sound plays.

@@ -19,7 +19,7 @@ Send the `colour`{:class="block3events"} message when the button is clicked.
 
 > [!TIP]
 >
-> The clothes already have code that changes their colour when they get the `colour`{:class="block3events"} message.
+> The clothes already have code that changes their colour when they receive the `colour`{:class="block3events"} message.
 
 ## Now run your code
 

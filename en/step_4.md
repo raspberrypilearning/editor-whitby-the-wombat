@@ -4,7 +4,7 @@ Copy the hat code to the top, trousers and shoes.
 
 ## Step 1
 
-Drag the `when this sprite clicked`{:class="block3events"} script onto the **top sprite** in the Sprite list.
+Drag the `when this sprite clicked`{:class="block3events"} script onto the **top sprite** in the **Sprite list**.
 
 Do the same for the **trousers sprite** and the **shoes sprite**.
 

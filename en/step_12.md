@@ -4,7 +4,7 @@ Make the outfit move and pose with Whitby.
 
 ## Step 1
 
-Drag the `when I receive`{:class="block3events"} script onto the **outfit sprite** in the Sprite list.
+Drag the `when I receive`{:class="block3events"} script onto the **outfit sprite** in the **Sprite list**.
 
 ## Step 2
 
